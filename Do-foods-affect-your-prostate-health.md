@@ -1,5 +1,3 @@
-![https://i0.wp.com/post.medicalnewstoday.com/wp-content/uploads/sites/3/2018/02/strawberries-blueberries-raspberries-and-blackberries-in-a-bowl-as-part-of-the-diet-for-an-enlarged-prostate.jpg?w=1155&h=1541](Do foods affect your prostate health )
-
 Most people are not aware of how to maintain their prostate health and prevent the occurrence of prostate cancer in their bodies. But you can get educated about how you can stop the chances of diagnosing prostate cancer with the help of a diet that is capable of shielding your body from this disease. 
 There is no evidence as such yet that the food which is thought of to be providing the benefit of less risk of getting affected by [prostate cancer](https://www.magicinepharma.com/tablet/abiracine-abiraterone-acetate). But prevention is better than cure, even if the food provides a little bit of strength to stand against this serious disease.
 
