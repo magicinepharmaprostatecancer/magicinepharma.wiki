@@ -9,7 +9,7 @@ You need to limit saturated fats from dairy, and other animal products. You will
 
 ## Ten Worst Foods for Prostate Health
 
-When the prostate gland is healthy, it stays in the shape of a doughnut and wrapped around the urethra, which is a tube via which men urinate. Your diet plays an important role in your prostate health and supports limiting the symptoms of prostate disease. But there are also foods that can make your prostate health worst as follows:
+When the prostate gland is healthy, it stays in the shape of a doughnut and wrapped around the urethra, which is a tube via which men urinate. Your diet plays an important role in your prostate health and supports limiting the symptoms of prostate disease. But there are also foods that can make your [prostate health](https://www.magicinepharma.com/capsule/xtandi-enzalutamide) worst as follows:
 
 When the prostate gland is healthy, it stays in the shape of a doughnut and wrapped around the urethra, which is a tube via which men urinate. Your diet plays an important role in your prostate health and supports limiting the symptoms of prostate disease. But there are also foods that can make your prostate health worst as follows:
 
